@@ -1,0 +1,8 @@
+# tooltrap.com (Julie's typo-domain) permanently redirects to the book site.
+# Added Jan 1, 2027 after tooltrap.com became a Netlify domain alias with its
+# own HTTPS certificate — Netlify has no alias-to-primary redirect option, so
+# the host redirect lives here.
+https://tooltrap.com/* https://thetooltrap.com/:splat 301!
+http://tooltrap.com/* https://thetooltrap.com/:splat 301!
+https://www.tooltrap.com/* https://thetooltrap.com/:splat 301!
+http://www.tooltrap.com/* https://thetooltrap.com/:splat 301!
